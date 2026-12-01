@@ -20,11 +20,16 @@ export default function Footer() {
           Sunshine Coast, QLD &middot; one developer, real products
         </p>
 
-        {!onContact && (
-          <Link href="/contact" className="text-sm text-gold hover:text-ember transition">
-            Get in touch &rarr;
+        <div className="flex items-center gap-6 text-sm">
+          <Link href="/privacy" className="text-parchment-dim hover:text-parchment transition">
+            Privacy
           </Link>
-        )}
+          {!onContact && (
+            <Link href="/contact" className="text-gold hover:text-ember transition">
+              Get in touch &rarr;
+            </Link>
+          )}
+        </div>
 
       </div>
     </footer>
