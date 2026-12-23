@@ -16,9 +16,17 @@ export default function Footer() {
           Kindled&nbsp;Co
         </p>
 
-        <p className="text-sm text-parchment-dim text-center">
-          Sunshine Coast, QLD &middot; one developer, real products
-        </p>
+        <div className="text-center">
+          <p className="text-sm text-parchment-dim">
+            Sunshine Coast, QLD &middot; one developer, real products
+          </p>
+          <p className="text-xs text-parchment-dim/70 mt-1">
+            ABN 11 893 978 849 &middot;{" "}
+            <a href="mailto:hello@kindledco.com.au" className="hover:text-parchment transition">
+              hello@kindledco.com.au
+            </a>
+          </p>
+        </div>
 
         <div className="flex items-center gap-6 text-sm">
           <Link href="/privacy" className="text-parchment-dim hover:text-parchment transition">

@@ -75,6 +75,13 @@ export default function ContactPage() {
             or added to any mailing list without your say-so.
           </p>
 
+          <p className="text-sm text-parchment-dim pt-2">
+            Prefer email?{" "}
+            <a href="mailto:hello@kindledco.com.au" className="text-gold hover:text-ember transition">
+              hello@kindledco.com.au
+            </a>
+          </p>
+
         </form>
 
       </div>
